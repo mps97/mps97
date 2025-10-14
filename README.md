@@ -4,7 +4,7 @@
 
 ## The Odin Project
 
-**Foundations** – *60%*
+**Foundations** – *62%*
 
 **Full Stack JavaScript** – 0%
 
